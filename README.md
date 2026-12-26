@@ -16,7 +16,7 @@ conjecture holds (Theorem 4).
 
 ## Files
 
-- `main.tex`, `main.pdf`: the paper.
+- `main.tex`, [`main.pdf`](main.pdf): the paper.
 - `check_counterexample.py`, `check_counterexample.out`: checks in exact rational arithmetic the intervals in the
   proof of Theorem 2 and the integer example in Remark 7. Standard library only.
 - `monte_carlo.py`, `monte_carlo.out`: the Monte Carlo averages of Remark 8
